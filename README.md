@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e3a8a&height=200&section=header&text=Muhammad%20Sangraiz%20Khan&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Cybersecurity%20Enthusiast%20%7C%20MPhil%20Scholar&descAlignY=60&descSize=18" alt="Banner" />
+<img src="banner.jpg" alt="Banner" width="100%" />
 
+# Muhammad Sangraiz Khan
+
+**Cybersecurity Enthusiast · MPhil Scholar**
+
+</div>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Cybersecurity+%7C+Networking+%7C+Linux;Learning+in+public%2C+one+repo+at+a+time;Understanding+systems+to+protect+them" alt="Typing animation" />
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile%20Views&color=1e3a8a&style=flat-square)
 
 </div>
 
