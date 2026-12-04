@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm YOUR NAME 👋</h1>
+<h1 align="center">Hi, I'm Muhammad Sangraiz Khan 👋</h1>
 
 <p align="center">
   <b>Cybersecurity Enthusiast | MPhil Scholar</b><br>
