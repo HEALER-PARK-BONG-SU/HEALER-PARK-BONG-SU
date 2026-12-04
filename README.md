@@ -46,7 +46,7 @@ I'm an MPhil scholar in Computer Science with a strong passion for **cybersecuri
 
 ## 📫 Connect With Me
 
-[![Pinterest](https://img.shields.io/badge/Pinterest-YOUR_NAME-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/YOUR-USERNAME/)
+[![Pinterest](https://img.shields.io/badge/Pinterest-RaizKhan23-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/RaizKhan23/)
 
 ---
 
