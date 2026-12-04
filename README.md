@@ -1,55 +1,64 @@
-<h1 align="center">Hi, I'm Muhammad Sangraiz Khan 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Cybersecurity Enthusiast | MPhil Scholar</b><br>
-  Passionate about security, systems and everything in between.
-</p>
+# Muhammad Sangraiz Khan
 
----
+**Cybersecurity Enthusiast · MPhil Scholar**
 
-## 🔐 About Me
+Security, networks and systems. Learning in public.
 
-I'm an MPhil scholar in Computer Science with a strong passion for **cybersecurity**. I love understanding how systems work, how networks talk to each other, and how they can be protected. I learn by doing, and I share what I learn here on GitHub.
+</div>
 
-## 🎯 What I'm Into
+<br>
 
-- 🔐 **Cybersecurity**: learning how attacks work and how to defend against them
-- 🌐 **Networking**: IP addressing, subnetting, protocols and network security
-- 💻 **Programming**: writing code and building small tools
-- 🖥️ **Operating Systems**: how processes, threads and memory work
-- 🐧 **Linux**: living in the terminal and exploring the command line
-- ➕ ...and always more to discover
+## About
 
-## 🛠️ Skills and Tools
+I am an MPhil scholar in Computer Science focused on **cybersecurity**. I am interested in how systems and networks work, how they fail, and how to protect them. This profile is where I document my learning, notes and practice projects.
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-1F2937?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
-![Networking](https://img.shields.io/badge/Networking-0A66C2?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<br>
 
-## 🌱 Currently Learning
+## Focus Areas
+
+| Area | What I explore |
+|:--|:--|
+| **Cybersecurity** | Attack techniques, defense, and security fundamentals |
+| **Networking** | IP addressing, subnetting, protocols, network security |
+| **Programming** | Writing code and building small tools |
+| **Operating Systems** | Processes, threads, memory and scheduling |
+| **Linux** | Command line, administration and scripting |
+
+<br>
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode&theme=dark" alt="Tech stack" />
+
+</div>
+
+<br>
+
+## Currently Learning
 
 - Cybersecurity fundamentals
 - Computer networking in depth
-- Git and GitHub
 - Linux and operating system internals
+- Git and GitHub workflows
 
-## 📂 What You'll Find Here
+<br>
 
-- 📝 Study notes on networking and security
-- 💻 Practice code and small projects
-- 🐧 Linux and OS lab work
+## Connect
 
-## 📫 Connect With Me
+<div align="center">
 
-[![Pinterest](https://img.shields.io/badge/Pinterest-RaizKhan23-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://www.pinterest.com/RaizKhan23/)
+<a href="https://www.pinterest.com/RaizKhan23/">
+  <img src="https://img.shields.io/badge/Pinterest-RaizKhan23-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
+</a>
 
----
+</div>
 
-<p align="center">
-  <i>"Learning every day, sharing every step."</i> 🚀
-</p>
+<br>
+
+<div align="center">
+  <sub>Learning every day, sharing every step.</sub>
+</div>
