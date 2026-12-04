@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="banner.jpeg" alt="Banner" width="100%" />
+# Muhammad Sangraiz Khan
 
-<br><br>
+**Cybersecurity Enthusiast · MPhil Scholar**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Muhammad+Sangraiz+Khan;Cybersecurity+Enthusiast+%7C+MPhil+Scholar;Networking+%7C+Linux+%7C+Operating+Systems" alt="Name" />
+Networking · Linux · Operating Systems · Programming
 
 </div>
 
