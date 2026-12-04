@@ -100,22 +100,6 @@ git commit -m "Clear message" # save a snapshot
 git push                      # upload to GitHub
 ```
 
-<br>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HEALER-PARK-BONG-SU&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HEALER-PARK-BONG-SU&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=HEALER-PARK-BONG-SU&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-<br>
 
 ## Connect
 
