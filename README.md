@@ -2,21 +2,15 @@
 
 <img src="banner.jpeg" alt="Banner" width="100%" />
 
-# Muhammad Sangraiz Khan
+<br><br>
 
-**Cybersecurity Enthusiast · MPhil Scholar**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Muhammad+Sangraiz+Khan;Cybersecurity+Enthusiast+%7C+MPhil+Scholar;Networking+%7C+Linux+%7C+Operating+Systems" alt="Name" />
 
 </div>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Cybersecurity+%7C+Networking+%7C+Linux;Learning+in+public%2C+one+repo+at+a+time;Understanding+systems+to+protect+them" alt="Typing animation" />
 
 <br>
 
-
-</div>
-
----
-
-## 👤 About Me
+## About Me
 
 I am an **MPhil scholar in Computer Science** with a strong interest in **cybersecurity**. I enjoy understanding how systems and networks work, how they can fail, and how to defend them. I learn by doing, and this profile is where I keep my notes, practice code and projects.
 
@@ -24,7 +18,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## ⚡ Quick Facts
+## Quick Facts
 
 | | |
 |:--|:--|
@@ -36,7 +30,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 🎯 Focus Areas
+## Focus Areas
 
 | Area | What I explore |
 |:--|:--|
@@ -49,7 +43,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -59,7 +53,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 🗺️ Learning Roadmap
+## Learning Roadmap
 
 | Topic | Status |
 |:--|:--|
@@ -77,7 +71,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 📂 What You'll Find Here
+## What You'll Find Here
 
 - 📝 **Study notes**: networking, IP addressing, Linux, operating systems
 - 💻 **Practice code**: C++ and Python exercises
@@ -86,7 +80,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 🎯 Goals
+## Goals
 
 - [ ] Build a solid base in networking and operating systems
 - [ ] Write my own small security tools in Python
@@ -96,7 +90,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <br>
 
-## 🔄 My Daily Git Routine
+## My Daily Git Routine
 
 ```bash
 git pull                      # get the latest version
@@ -108,22 +102,22 @@ git push                      # upload to GitHub
 
 <br>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HEALER-PARK-BONG-SU&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HEALER-PARK-BONG-SU&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true&background=0f172a" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=HEALER-PARK-BONG-SU&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
 <br>
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
 
@@ -131,20 +125,8 @@ git push                      # upload to GitHub
   <img src="https://img.shields.io/badge/Pinterest-RaizKhan23-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" />
 </a>
 
-<!-- Add more buttons here later, for example:
-<a href="https://www.linkedin.com/in/YOUR-ID/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
--->
-
-</div>
-
-<br>
-
-<div align="center">
+<br><br>
 
 **Learning every day, sharing every step.** 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=100&section=footer" alt="Footer" />
 
 </div>
