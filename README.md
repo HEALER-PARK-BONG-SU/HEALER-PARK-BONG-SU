@@ -44,12 +44,15 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 <br>
 
 ## Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode,html,css,bootstrap,js&theme=dark" alt="Tech stack" />
+</p>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode,html,css,bootstrap,js&theme=dark" alt="Tech stack" />
-
-</div>
+## Security Tools
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap" />
+</p>
 
 <br>
 
