@@ -48,6 +48,9 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode,html,css,bootstrap,js&theme=dark" alt="Tech stack" />
 </p>
 C++ . Python . SQL . JavaScript
+<br>
+<br>
+
 ## 🛡️ Offensive Security Arsenal
 
 ### 🐧 Platforms & Labs
