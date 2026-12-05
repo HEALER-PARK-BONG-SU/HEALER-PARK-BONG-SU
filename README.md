@@ -47,7 +47,7 @@ I am an **MPhil scholar in Computer Science** with a strong interest in **cybers
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,git,github,cpp,py,vscode,html,css,bootstrap,js&theme=dark" alt="Tech stack" />
 
 </div>
 
